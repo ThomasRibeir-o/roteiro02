@@ -58,4 +58,8 @@ public class Passengers {
         return null;
     }
     
+    public int passengersSize(){
+        return passengers.size();
+    }
+    
 }

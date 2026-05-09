@@ -41,6 +41,10 @@ public class Flight {
         setFlightStatus(newStatus);
     }
     
+    public int passengersSize(){
+        return passengersOnFlight.passengersSize();
+    }
+    
     public void add(Passenger passenger){
         passengersOnFlight.add(passenger);
     }

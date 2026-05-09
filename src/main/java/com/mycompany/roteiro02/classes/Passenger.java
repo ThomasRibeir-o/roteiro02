@@ -11,15 +11,26 @@ package com.mycompany.roteiro02.classes;
 public class Passenger {
     private String cpf;
     private String name;
+    private Loyalty loyalitySystem;
 
     public Passenger(String cpf, String name) {
         this.cpf = cpf;
         this.name = name;
+        
     }
 
     public Passenger() {
         this.cpf = "";
         this.name = "";
+        loyalitySystem = new Loyalty();
+    }
+
+    public Loyalty getLoyalitySystem() {
+        return loyalitySystem;
+    }
+
+    public void setLoyalitySystem(Loyalty loyalitySystem) {
+        this.loyalitySystem = loyalitySystem;
     }
     
     public String getCpf() {

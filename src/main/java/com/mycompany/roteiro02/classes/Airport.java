@@ -27,6 +27,16 @@ public class Airport {
         this.flightsOnAirport = new Flights();
     }
     
+    public String lossFlights(){
+        StringBuilder lossFlights = new StringBuilder();
+        for(Flight f: flightsOnAirport.getFlights()){
+            if(f.passengersSize() < 5){
+                lossFlights.append("flight id = ").append(f.getFlightId()).append("\n");
+            }
+        }
+        return lossFlights.toString();
+    }
+    
     public void add(Flight flight){
         flightsOnAirport.add(flight);
     }

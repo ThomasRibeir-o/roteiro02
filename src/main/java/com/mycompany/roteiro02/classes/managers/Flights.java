@@ -58,5 +58,9 @@ public class Flights {
         }
         return null;
     }
+
+    public List<Flight> getFlights() {
+        return flights;
+    }
     
 }
